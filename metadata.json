@@ -1,0 +1,6 @@
+{
+  "name": "8K Wallpaper Studio",
+  "description": "Stunning 8K & 4K HD Wallpapers with AI Generation and Live Preview",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
